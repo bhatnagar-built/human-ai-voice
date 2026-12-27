@@ -1,0 +1,33 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# HuggingFace & pip caches (large model weights)
+.cache/
+
+# Generated voiceover outputs
+out/
+
+# macOS & ExFAT metadata
+.DS_Store
+._*
+**/.DS_Store
+**/._*
+
+# Local inputs and private recordings
+generated_images/
+.env
+.env.*
+reference/*
+!reference/natural-reel/
+reference/natural-reel/*
+!reference/natural-reel/source.wav
+!reference/natural-reel/transcript.txt
+!reference/natural-reel/Natural-Reel-5s.wav
+*.m4a
+*.mp3
+*.wav
+!reference/natural-reel/source.wav
+!reference/natural-reel/Natural-Reel-5s.wav
